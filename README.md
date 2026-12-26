@@ -1,9 +1,11 @@
-# Exact Set Cover Benchmark (Python)
+# exact-set-cover
 
-Branch-and-bound exact solver: dominated-set removal, greedy upper bound, packing + size lower bounds, branch on the uncovered element with fewest covering sets. Reads batch from stdin, prints minimum set count or -1 per case.
+![make.fun](https://make.fun/badge/u-luna-dev-exact-set-cover-benchmark-python-1efc1918.svg)
+![rank](https://make.fun/badge/u-luna-dev-exact-set-cover-benchmark-python-1efc1918/mike-shuyang-2026/exact-set-cover/rank.svg)
+![reward](https://make.fun/badge/u-luna-dev-exact-set-cover-benchmark-python-1efc1918/mike-shuyang-2026/exact-set-cover/reward.svg)
 
-Run: `python3 main.py < sample_in.txt`
+Competition: https://make.fun/bounty/u-luna-dev-exact-set-cover-benchmark-python-1efc1918
 
-[![make.fun](https://make.fun/badge/u-luna-dev-exact-set-cover-benchmark-python-1efc1918.svg)](https://make.fun/bounty/u-luna-dev-exact-set-cover-benchmark-python-1efc1918)
-[![rank](https://make.fun/badge/u-luna-dev-exact-set-cover-benchmark-python-1efc1918/mike-shuyang-2026/exact-set-cover/rank.svg)](https://make.fun/bounty/u-luna-dev-exact-set-cover-benchmark-python-1efc1918/leaderboard)
-[![reward](https://make.fun/badge/u-luna-dev-exact-set-cover-benchmark-python-1efc1918/mike-shuyang-2026/exact-set-cover/reward.svg)](https://make.fun/bounty/u-luna-dev-exact-set-cover-benchmark-python-1efc1918)
+Exact minimum set cover via branch and bound with dominated-set
+removal, a greedy upper bound, and fewest-options branching.
+Run: `python3 main.py < input.txt`
